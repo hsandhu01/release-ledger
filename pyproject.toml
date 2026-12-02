@@ -1,0 +1,9 @@
+[project]
+name = "release-ledger"
+version = "1.0.0"
+description = "A transactional release-policy ledger for staged promotion, regression checks and local rollback decisions."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[tool.unittest]
+start-directory = "tests"

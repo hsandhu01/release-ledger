@@ -1,0 +1,166 @@
+{
+  "mode": "local_policy_demonstration",
+  "passed": true,
+  "healthy": {
+    "status": "promoted",
+    "stable": "v1.1.0",
+    "stages": [
+      {
+        "stage": 1,
+        "action": "promote",
+        "reason": "policy_passed",
+        "groups": {
+          "baseline": {
+            "samples": 600,
+            "errors": 6,
+            "error_rate": 0.01,
+            "error_interval": {
+              "low": 0.004590922177703986,
+              "high": 0.021643544815722365
+            },
+            "p95_ms": 215.167
+          },
+          "candidate": {
+            "samples": 600,
+            "errors": 3,
+            "error_rate": 0.005,
+            "error_interval": {
+              "low": 0.0017018776582780589,
+              "high": 0.0145962063452853
+            },
+            "p95_ms": 204.716
+          }
+        },
+        "p95_ratio": 0.9514284253626253
+      },
+      {
+        "stage": 5,
+        "action": "promote",
+        "reason": "policy_passed",
+        "groups": {
+          "baseline": {
+            "samples": 600,
+            "errors": 6,
+            "error_rate": 0.01,
+            "error_interval": {
+              "low": 0.004590922177703986,
+              "high": 0.021643544815722365
+            },
+            "p95_ms": 213.57
+          },
+          "candidate": {
+            "samples": 600,
+            "errors": 3,
+            "error_rate": 0.005,
+            "error_interval": {
+              "low": 0.0017018776582780589,
+              "high": 0.0145962063452853
+            },
+            "p95_ms": 205.353
+          }
+        },
+        "p95_ratio": 0.9615254951538138
+      },
+      {
+        "stage": 25,
+        "action": "promote",
+        "reason": "policy_passed",
+        "groups": {
+          "baseline": {
+            "samples": 600,
+            "errors": 6,
+            "error_rate": 0.01,
+            "error_interval": {
+              "low": 0.004590922177703986,
+              "high": 0.021643544815722365
+            },
+            "p95_ms": 214.49
+          },
+          "candidate": {
+            "samples": 600,
+            "errors": 3,
+            "error_rate": 0.005,
+            "error_interval": {
+              "low": 0.0017018776582780589,
+              "high": 0.0145962063452853
+            },
+            "p95_ms": 205.513
+          }
+        },
+        "p95_ratio": 0.958147232971234
+      },
+      {
+        "stage": 100,
+        "action": "promote",
+        "reason": "policy_passed",
+        "groups": {
+          "baseline": {
+            "samples": 600,
+            "errors": 6,
+            "error_rate": 0.01,
+            "error_interval": {
+              "low": 0.004590922177703986,
+              "high": 0.021643544815722365
+            },
+            "p95_ms": 214.891
+          },
+          "candidate": {
+            "samples": 600,
+            "errors": 3,
+            "error_rate": 0.005,
+            "error_interval": {
+              "low": 0.0017018776582780589,
+              "high": 0.0145962063452853
+            },
+            "p95_ms": 206.009
+          }
+        },
+        "p95_ratio": 0.9586674174348856
+      }
+    ],
+    "audit": {
+      "matched": true,
+      "records": 9,
+      "chain_digest": "37da35b9f1a49cc11d1fb9c1f15e459562378f64cacc9fa27e73c1d093915cad",
+      "samples": 4800
+    }
+  },
+  "regression": {
+    "status": "aborted",
+    "stable": "v2.0.0",
+    "traffic_percent": 0,
+    "evaluation": {
+      "action": "abort",
+      "reason": "latency_regression",
+      "groups": {
+        "baseline": {
+          "samples": 600,
+          "errors": 6,
+          "error_rate": 0.01,
+          "error_interval": {
+            "low": 0.004590922177703986,
+            "high": 0.021643544815722365
+          },
+          "p95_ms": 200.0
+        },
+        "candidate": {
+          "samples": 600,
+          "errors": 72,
+          "error_rate": 0.12,
+          "error_interval": {
+            "low": 0.09638593328911231,
+            "high": 0.14844895948129996
+          },
+          "p95_ms": 400.0
+        }
+      },
+      "p95_ratio": 2.0
+    },
+    "audit": {
+      "matched": true,
+      "records": 3,
+      "chain_digest": "9b132e63267a59fc8af376eed50058aefcb8b0237bae3b7b4cc1840cab2a5ca9",
+      "samples": 1200
+    }
+  }
+}
